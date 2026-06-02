@@ -1,0 +1,46 @@
+{
+  "name": "HMM Maintenance Ops",
+  "short_name": "HMM Ops",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#080e1a",
+  "theme_color": "#0b1120",
+  "description": "HMM Maintenance Operations - Production CMMS Dashboard with Work Orders, PM Schedules, Escalations, Messaging, and AI Assistant",
+  "orientation": "any",
+  "categories": ["business", "productivity", "utilities"],
+  "scope": "/",
+  "lang": "en-US",
+  "dir": "ltr",
+  "prefer_related_applications": true,
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Dashboard",
+      "url": "/#dashboard",
+      "description": "View KPI dashboard"
+    },
+    {
+      "name": "New Work Order",
+      "url": "/#request",
+      "description": "Submit a new work order"
+    },
+    {
+      "name": "Escalations",
+      "url": "/#escalations",
+      "description": "View escalation queue"
+    }
+  ]

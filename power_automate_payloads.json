@@ -1,0 +1,1 @@
+{"employee_request":{"type":"employee_request","work_order":{"WO ID":"WO-069","Priority":"High","Machine / Area":"VF4","Task / Scope":"Example issue","Production Impact":"Yes"}},"maintenance_update":{"type":"maintenance_update","work_order":{"WO ID":"WO-069","Status":"Complete","Communication + Closeout":"Work completed | Downtime: 30 min | Parts: none"}}}

@@ -1,0 +1,4 @@
+CREATE TABLE work_orders (wo_id TEXT PRIMARY KEY, date TEXT, start_time TEXT, end_time TEXT, priority TEXT, category TEXT, machine_area TEXT, task_scope TEXT, status TEXT, production_impact TEXT, follow_up TEXT, completed_date TEXT);
+CREATE TABLE pm_schedule (id INTEGER PRIMARY KEY AUTOINCREMENT, machine TEXT, frequency TEXT, pm_task TEXT, status TEXT, next_due TEXT, requires_downtime TEXT, notes TEXT);
+CREATE TABLE machines (id INTEGER PRIMARY KEY AUTOINCREMENT, manufacturer TEXT, model TEXT, year TEXT, machine_type TEXT, serial_number TEXT, tier TEXT, status TEXT, notes TEXT);
+CREATE TABLE maintenance_updates (id INTEGER PRIMARY KEY AUTOINCREMENT, wo_id TEXT, technician TEXT, status TEXT, work_performed TEXT, parts_used TEXT, downtime_minutes INTEGER, safety_concern TEXT, follow_up_required TEXT, next_due_date TEXT, created_at TEXT DEFAULT CURRENT_TIMESTAMP);

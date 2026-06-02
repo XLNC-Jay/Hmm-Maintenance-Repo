@@ -1,0 +1,31 @@
+{
+  "appId": "com.hmm.maintenanceops",
+  "appName": "HMM Maintenance Ops",
+  "webDir": ".",
+  "server": {
+    "url": "https://hmm-maintenance-ops.netlify.app",
+    "cleartext": true
+  },
+  "ios": {
+    "contentInset": "always",
+    "allowsLinkPreview": true,
+    "scheme": "HMM Maintenance Ops"
+  },
+  "android": {
+    "allowMixedContent": true,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": true
+  },
+  "plugins": {
+    "SplashScreen": {
+      "launchShowDuration": 2000,
+      "backgroundColor": "#080e1a",
+      "showSpinner": true,
+      "spinnerColor": "#2d7aff"
+    },
+    "StatusBar": {
+      "style": "DARK",
+      "backgroundColor": "#080e1a"
+    }
+  }
+}

@@ -1,0 +1,32 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: hmm
+      POSTGRES_PASSWORD: hmm_password
+      POSTGRES_DB: hmm_maintenance
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U hmm -d hmm_maintenance"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  app:
+    build:
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "3000:3000"
+    environment:
+      DATABASE_URL: postgresql://hmm:hmm_password@db:5432/hmm_maintenance
+      PORT: "3000"
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      ADMIN_EMAIL: ${ADMIN_EMAIL:-jay.graceffo@icloud.com}
+
+volumes:
+  pgdata:
